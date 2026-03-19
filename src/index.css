@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "SuperDuper";
+  src: url("./font/AH_SuperDuper-Medium.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Rockstar";
+  src: url("./font/Rockstar-ExtraBold.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "silka";
+  src: url("./font/silkamono-regular.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@theme {
+  --font-Rockstar: "Rockstar", sans-serif;
+  --font-SuperDuper: "SuperDuper", sans-serif;
+  --font-silka: "silka", sans-serif;
+}
+@theme {
+  --font-sans: ui-sans-serif, system-ui, sans-serif,
+  "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+  "Noto Color Emoji";
+}
+
+.grad2 {
+  background: linear-gradient(
+    225deg,
+    #cba775 0%,
+    #c6ac81 20%,
+    #abaa85 40%,
+    #87a080 60%,
+    #678e73 80%,
+    #5a765e 100%
+  );
+}
+
+.grad1 {
+  background: linear-gradient(
+    90deg, 
+    #d9b3e2 0.000%, 
+    #d2a4e3 8.333%,
+    #ca94e2 16.667%,
+    #c183e1 25.000%, 
+    #b673de 33.333%,
+    #aa63da 41.667%,
+    #9d54d5 50.000%,
+    #9047ce 58.333%,
+    #833cc7 66.667%,
+    #7533bf 75.000%,
+    #692eb7 83.333%,
+    #5d2bae 91.667%,
+    #522ca4 100.000%);
+}
