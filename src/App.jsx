@@ -18,7 +18,7 @@ function App() {
         </div>
         <div className='w-full flex-1 flex gap-8 overflow-hidden'>
           <div className='h-full flex-4  flex flex-col gap-2'>
-            <div className='flex-1 w-full flex flex-col text-[3.3cqmin] font-[satoshi]'>
+            <div className='flex-1 w-full flex flex-col lg:text-[3.3cqmin] text-[2.7cqmin] font-[satoshi]'>
               <div className='w-full flex-1'>
                 <h1>Front End Developer</h1>
               </div>
@@ -33,7 +33,7 @@ function App() {
             <div className='w-full h-0.5 bg-gray-400'></div>
             <div className='flex-2 w-full flex flex-col gap-2 mt-4'>
               <h1 className='text-[4cqmin] text-black font-[satoshi]'>About Me.</h1>
-              <div className='w-full flex-1 bg-black flex gap-4 text-white font-silka p-3 text-[2cqmin] flex-col text-justify'>
+              <div className='w-full flex-1 bg-black flex gap-4 text-white font-silka p-3 xl:text-[2cqmin] lg:text-[1.6cqmin] md:text-[1.3cqmin] text-[1.2cqmin] flex-col lg:text-justify'>
                 <p>Final-year B.Tech student focused on front-end development, with hands-on experience from personal projects and collaborative work.
                 I enjoy building clean, responsive interfaces and bringing ideas to life through thoughtful design and interaction.</p>
                 <p>Currently looking for opportunities to apply my skills in a professional environment and grow as a developer.</p>
